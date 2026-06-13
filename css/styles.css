@@ -1,0 +1,99 @@
+/* make the width sizing include the padding and border */
+* {
+	box-sizing: border-box;
+}
+
+/* set the default style for the webpage */
+body {
+	margin: 0;
+	color: var(--black);
+	font-family: sans-serif;
+	line-height: 1.6;
+	background: var(--yellow-bg);
+	font-family: sans-serif;
+}
+
+h1,
+h2 {
+	margin-top: 0;
+	font-family: "Rockwell", "Georgia", serif;
+}
+
+.site-header {
+	position: sticky; /*make the header always stay at the top when scrolling */
+	top: 0;
+	display: flex; 
+	align-items: center; /*align the items at the same height position*/
+	justify-content: space-between; /*so the logo placed -> left and navigation -> right */
+	padding: 0.8rem 1.4rem; /*give some space for the logo and navigation bar, to make it not too close to the edge  */
+	background-color: #eeffee;
+	border-bottom: 2px solid black;
+	border-radius: 0 0 5px 5px
+}
+
+.logo-button {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.65rem; /* add space between the logo and the text */
+	color: inherit;
+	text-decoration: none;  /* remove url line */
+	font-weight: 700;
+	border-radius: 999px; /* the border is a circle, which be shown when hover at the Logo or its text */
+	padding: 0.25rem 0.75rem 0.25rem 0.25rem; 
+	transition: transform 0.2s ease, background-color 0.2s ease; /* timer of the animation */
+}
+
+.logo-button img {
+	width: 42px;
+	height: 42px;
+	object-fit: contain; /* To make the image is fit nicely in the defined container */
+}
+
+.logo-button:hover,
+.logo-button:focus-visible {
+	transform: translateY(-1px); /* make a going up animation when hover or focus on the logo */
+	background-color: var(--yellow);
+	outline: none;
+}
+
+.top-nav {
+	flex-shrink: 0; /* prevent the nav bar from compressing when screen size is small*/
+}	
+
+.nav-menu {
+	list-style: none; /* remove the default bullet points from the list */
+	display: flex;
+	gap: 0.5rem;
+	margin: 0;
+	padding: 0;
+}
+
+.nav-link {
+	display: inline-block; /* It make the nav link is align horizontally with custom padding and border*/
+	color: var(--black);
+	text-decoration: none;
+	font-weight: 700;
+	padding: 0.45rem 0.8rem;
+	border-radius: 999px;
+	border: 1px solid var(--brown);
+	transition: all 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+	background-color: var(--yellow);
+	transform: translateY(-1px);
+	outline: none; /* If the user use TAB key and hover on the nav link, use our custom focus style instead of the default one*/
+}
+
+.nav-link.is-active {
+	background-color: var(--dark-yellow);
+	border-color: var(--brown);
+	box-shadow: inset 0 -2px 0 var(--brown); /* add a shadow at the bottom of nav link for current active page */
+}
+
+.page-content {
+	max-width: 100%; /*set a max width for the content */
+	margin: 0; /* centre the content horizontally automatically */
+	padding: 2rem 1rem 2.5rem;
+}
