@@ -1,7 +1,7 @@
 //take it from exercise 5 shared_constants.js
-const margin = { top: 36, right: 24, bottom: 56, left: 120 };
+const margin = { top: 36, right: 24, bottom: 72, left: 70 };
 const width = 1000;
-const height = 320;
+const height = 380;
 const innerWidth = width - margin.left - margin.right;
 const innerHeight = height - margin.top - margin.bottom;
 

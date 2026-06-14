@@ -24,35 +24,48 @@
     </header>
 
     <main class="page-content">
-        <section class="filters-row">
-            <div class="filters" id="filters-controls">
-                <label>Year: <select id="filter-year"></select></label>
-                <label>Jurisdiction: <select id="filter-jurisdiction"></select></label>
-                <label>Metric: <select id="filter-metric"></select></label>
-                <button id="filter-reset" class="btn-reset">Reset View</button>
-            </div>
-        </section>
+        <aside class="dashboard-sidebar">
+            <section class="sidebar-panel sidebar-panel--filters">
+                <h2>Filter options</h2>
+                <div class="filters" id="filters-controls">
+                    <label>Year: <select id="filter-year"></select></label>
+                    <label>Jurisdiction: <select id="filter-jurisdiction"></select></label>
+                    <button id="filter-reset" class="btn-reset">Reset View</button>
+                </div>
+            </section>
 
-        <section class="kpi-row">
-            <div class="kpi-main" id="kpi-main"></div>
-            <div class="kpi-cards" id="kpi-cards"></div>
-        </section>
+            <section class="sidebar-panel sidebar-panel--kpis">
+                <h2>Key performance indicators</h2>
+                <div class="kpi-row">
+                    <div class="kpi-main" id="kpi-main"></div>
+                    <div class="kpi-cards" id="kpi-cards"></div>
+                </div>
+            </section>
+        </aside>
 
-        <section class="chart-block chart-block--centered">
-            <h2>States with the Highest Speeding Fines in Australia</h2>
-            <div id="jurisdiction-speeding-bar" class="responsive-svg-container"></div>
+        <section class="dashboard-main">
+            <section class="chart-grid">
+                <article class="chart-panel chart-panel--large">
+                    <div class="chart-panel__header">
+                        <h2>Drug tests conducted vs positive results</h2>
+                    </div>
+                    <div id="drug-trend-line" class="responsive-svg-container"></div>
+                </article>
 
-            <h2>Camera Types Capturing the Highest Speeding Fines</h2>
-            <div id="camera-speeding-bar" class="responsive-svg-container"></div>
+                <article class="chart-panel chart-panel--medium">
+                    <div class="chart-panel__header">
+                        <h2>Positive results by jurisdiction</h2>
+                    </div>
+                    <div id="positive-drug-bar" class="responsive-svg-container"></div>
+                </article>
 
-            <h2>Fines Trend Over Time</h2>
-            <div id="fines-line-chart" class="responsive-svg-container"></div>
-
-            <h2>Fines by Location (Stacked by Detection Method)</h2>
-            <div id="location-stacked-bar" class="responsive-svg-container"></div>
-
-            <h2>Heatmap: Monthly Fines by Location</h2>
-            <div id="location-heatmap" class="responsive-svg-container"></div>
+                <article class="chart-panel chart-panel--medium">
+                    <div class="chart-panel__header">
+                        <h2>Drug tests per 10,000 licences by jurisdiction</h2>
+                    </div>
+                    <div id="jurisdiction-drug-bar" class="responsive-svg-container"></div>
+                </article>
+            </section>
         </section>
     </main>
 
