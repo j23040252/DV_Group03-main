@@ -1,5 +1,5 @@
 # COS30045-2026-ProjectDesignBook
-This project is a collaboration between 2 members from INTI International College Subang in collaboration with Swinburne University of Technology. This is the MARCH 2026 Semester, and our course code is COS 30045.
+This project is a collaboration between 2 members from INTI International College Subang in partnership with Swinburne University of Technology. In this project, we used an Australian transport statistics dataset focusing on fines for mobile phone use, speeding, and drug testing. We built an interactive dashboard to showcase the data using standard web technologies and D3.js.
 
 ### Team Members:
 1. Ang Boon Pin (J23040252)
